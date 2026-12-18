@@ -11,6 +11,8 @@ h1 {
     background-color: #D6D6D6;
     padding: 40px 40px;
     text-align: center;
+    font-size: 40px;
+    margin: 0px;
 }
 h2 {
     text-align: center;
@@ -30,8 +32,7 @@ h2 {
     transform: scaleX(-1);
 }
 #Dog {
-    display: block;
-    margin: auto;
+    margin-right: 100px
 }
 #Dog:hover{
     transform: rotate(360);
