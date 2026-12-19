@@ -17,6 +17,18 @@ h1 {
 h2 {
     text-align: center;
 }
+h3 {
+    text-align: center;
+}
+li {
+    padding: 20px;
+}
+#illusions {
+    width: 500px;
+}
+#cross {
+    width: 1000px;
+}
 #Spiral {
     width: 100px;
     position: absolute;
@@ -38,4 +50,7 @@ h2 {
     transform: rotate(360);
     transform: scale(1.1);
     box-shadow: 0 6px 100px black;
+}
+a:hover {
+    color: red
 }
